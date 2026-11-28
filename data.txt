@@ -1,0 +1,1 @@
+{"suriya": {"name": "suriya", "address": "indhra gandhi street", "phone": 5836474863}, "magesh": {"name": "magesh", "address": "Muthu gandhi street", "phone": 5836474856}}
